@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.18">
+  <attributes>
+    <attribute name="name" value="05_Kub_xossalari"/>
+    <attribute name="authors" value=""/>
+    <attribute name="about" value=""/>
+    <attribute name="saved" value="2026-12-10 00:00:00"/>
+  </attributes>
+  <function name="Main" type="None" variable="">
+    <parameters/>
+    <body>
+      <declare name="a" type="Real" array="False" size=""/><declare name="V" type="Real" array="False" size=""/><declare name="S" type="Real" array="False" size=""/><input variable="a"/><assign variable="V" expression="a * a * a"/><assign variable="S" expression="6 * a * a"/><output expression="V" newline="True"/><output expression="S" newline="True"/>
+    </body>
+  </function>
+</flowgorithm>
